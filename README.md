@@ -23,7 +23,7 @@ The `effortless` mod sets the effort for the main session with a Haiku judge. Th
 ## Install
 
 ```
-/plugin marketplace add <owner>/cost-effort-router
+/plugin marketplace add joejoerey-prog/cost-effort-router
 /plugin install cost-effort-router@cost-effort-router
 ```
 
