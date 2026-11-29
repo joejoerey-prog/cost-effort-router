@@ -18,7 +18,7 @@ It also limits subagents to two at once and forbids two writers on one file. It 
 
 ## Works with effortless
 
-The [effortless](https://github.com/) mod sets the effort for the main session with a Haiku judge. This mod does not touch effort. The two do not conflict: effortless has no `prompt.compose` hook, and this mod has only that hook. Turn on Auto for model in effortless if you also want model suggestions.
+The `effortless` mod sets the effort for the main session with a Haiku judge. This mod does not touch effort. The two do not conflict: effortless has no `prompt.compose` hook, and this mod has only that hook. Turn on Auto for model in effortless if you also want model suggestions.
 
 ## Install
 
