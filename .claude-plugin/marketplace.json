@@ -1,0 +1,7 @@
+{
+  "name": "cost-effort-router",
+  "owner": { "name": "joerey" },
+  "plugins": [
+    { "name": "cost-effort-router", "source": "./", "description": "Routes each task to the cheapest model and effort that fits." }
+  ]
+}

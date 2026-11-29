@@ -1,0 +1,1 @@
+{ "name": "cost-effort-router", "version": "0.1.0", "description": "Adds cost-efficient-build routing rules to every prompt so each task, subagent and review runs on the cheapest model and effort that fits. Works beside the effortless mod." }
